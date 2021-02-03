@@ -28,7 +28,8 @@ Folgende Topics seien hier exemplarisch genannt:
 
 ## Chapter 4: Import der KNX-Projektdatei
 
-## Chapter 5: Installation des Adapters und and Konfiguration 
-Relevante lehrreiche Antworten wären:
+## Chapter 5: Installation des Adapters und Konfiguration 
+Relevante lösungsorientierte Topics wären:
 
--[Issue 134](https://github.com/ioBroker/ioBroker.knx/issues/134)
+-[Missing licence key or entry, Topic 134](https://github.com/ioBroker/ioBroker.knx/issues/134)
+- [problems with user rights while installingm Topic 131](https://github.com/ioBroker/ioBroker.knx/issues/131)
