@@ -9,16 +9,18 @@ Diese nachfolgenden zusammengefassten Ergebnisse und Lösungen der vielen IO Use
 ## Chapter 1: DPT Typen Zuordnung auf KNX Objekte/states
 
 Wichtige Anmerkung: bei Überführung aus der doch sehr komplexen DPT Datenwelt in Kombination mit KO Flags und der Verknüpfung mit KO der ETS Devices ist eine gewisser Funnel-Ansatz gewählt, der eine 1:1 Zuordnung technisch nicht herstellen kann aufgrund der Unterschiede der beiden technik-Umgebungen, aber diese per Annäherung und Heuristik soweit es geht qualitativ hochwertig realisiert.
-Folgende Topics seien hier exemplarisch genannt:
- 
+Folgende Topics seien hier als Auswahl exemplarisch genannt:
 
-
-
-
+# 124
+# 144
+# 138
+# 104
+# 130
+# 126 
 
 ## Chapter 2: State values im KNX Objektbaum aktualisieren sich nicht 
 
-* Hier ist zu unterscheiden von einem Pull bzw. Pullprinzip aus Sicht des IOBrokers. Die Kommunikation des ETS Bus ist zwar im Hintergrund wichtig, soll hier aber nicht vertieft werden (zb Busmonitoring etc). Hier gibt es besser KNX spezifische Foren, die sachliche Fragen mit viel Expertise lösen.
+* Hier ist zu unterscheiden von einem Pull bzw. Pull-Prinzip aus Sicht des IOBroker. Die Kommunikation des ETS Bus ist zwar im Hintergrund wichtig, soll hier aber nicht vertieft werden (zB. Busmonitoring etc). Hier gibt es besser KNX spezifische Foren, die sachliche Fragen mit viel Expertise lösen.
 
   
 
